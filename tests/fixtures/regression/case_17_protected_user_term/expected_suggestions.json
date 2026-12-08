@@ -1,0 +1,9 @@
+{
+  "strength": "light",
+  "protected_terms": [
+    "Maria Gonzalez"
+  ],
+  "notes": "The user protected term Maria Gonzalez protects the sentence; only the user list catches this name.",
+  "suggestions": [],
+  "unchanged": 1
+}

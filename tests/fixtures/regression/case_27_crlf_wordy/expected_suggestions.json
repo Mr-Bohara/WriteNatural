@@ -1,0 +1,20 @@
+{
+  "strength": "light",
+  "protected_terms": [],
+  "notes": "Windows CRLF line endings: offsets are code points, and applying keeps the CRLF bytes.",
+  "suggestions": [
+    {
+      "rule_id": "rewrite.wordy_phrase",
+      "original": "in order to",
+      "replacement": "to",
+      "occurrence": 1
+    },
+    {
+      "rule_id": "rewrite.wordy_phrase",
+      "original": "prior to",
+      "replacement": "before",
+      "occurrence": 1
+    }
+  ],
+  "unchanged": 0
+}

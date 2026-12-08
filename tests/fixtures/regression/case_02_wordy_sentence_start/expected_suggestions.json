@@ -1,0 +1,14 @@
+{
+  "strength": "light",
+  "protected_terms": [],
+  "notes": "A phrase at the start of a sentence is shortened and the replacement is capitalized.",
+  "suggestions": [
+    {
+      "rule_id": "rewrite.wordy_phrase",
+      "original": "In order to",
+      "replacement": "To",
+      "occurrence": 1
+    }
+  ],
+  "unchanged": 0
+}

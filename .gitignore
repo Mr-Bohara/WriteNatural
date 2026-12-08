@@ -1,0 +1,21 @@
+# Virtual environment (never commit)
+.venv/
+
+# User data: documents database and logs stay out of version control (SECURITY_PRIVACY.md)
+data/
+
+# Python
+__pycache__/
+.pytest_cache/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# Local database and log files
+*.db
+*.db-wal
+*.db-shm
+*.log
+
+# Local secrets or overrides (none should exist)
+.env

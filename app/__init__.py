@@ -1,0 +1,1 @@
+"""WriteNatural application package."""

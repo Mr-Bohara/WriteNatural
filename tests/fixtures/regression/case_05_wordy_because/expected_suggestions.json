@@ -1,0 +1,14 @@
+{
+  "strength": "light",
+  "protected_terms": [],
+  "notes": "A reason phrase becomes an explicit because-clause; the meaning check accepts it because no connector existed in the replaced text.",
+  "suggestions": [
+    {
+      "rule_id": "rewrite.wordy_phrase",
+      "original": "Due to the fact that",
+      "replacement": "Because",
+      "occurrence": 1
+    }
+  ],
+  "unchanged": 0
+}

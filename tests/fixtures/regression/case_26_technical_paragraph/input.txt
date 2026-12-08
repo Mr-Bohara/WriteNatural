@@ -1,0 +1,1 @@
+The SQLite database stores every version. The FastAPI handler returns HTTP 404 when a document is missing. See https://example.com/docs for the `create_index` call, which needs 1,200 ms on this machine.

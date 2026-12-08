@@ -1,0 +1,14 @@
+{
+  "strength": "light",
+  "protected_terms": [],
+  "notes": "Concession phrase shortened to although.",
+  "suggestions": [
+    {
+      "rule_id": "rewrite.wordy_phrase",
+      "original": "Despite the fact that",
+      "replacement": "Although",
+      "occurrence": 1
+    }
+  ],
+  "unchanged": 0
+}

@@ -1,0 +1,14 @@
+{
+  "strength": "light",
+  "protected_terms": [],
+  "notes": "A wordy phrase inside a sentence is shortened.",
+  "suggestions": [
+    {
+      "rule_id": "rewrite.wordy_phrase",
+      "original": "in order to",
+      "replacement": "to",
+      "occurrence": 1
+    }
+  ],
+  "unchanged": 0
+}

@@ -1,0 +1,14 @@
+{
+  "strength": "light",
+  "protected_terms": [],
+  "notes": "Exception phrase shortened to except for (grammatical replacement).",
+  "suggestions": [
+    {
+      "rule_id": "rewrite.wordy_phrase",
+      "original": "With the exception of",
+      "replacement": "Except for",
+      "occurrence": 1
+    }
+  ],
+  "unchanged": 0
+}

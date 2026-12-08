@@ -1,0 +1,20 @@
+{
+  "strength": "light",
+  "protected_terms": [],
+  "notes": "Sentence-initial phrase plus a mid-sentence phrase.",
+  "suggestions": [
+    {
+      "rule_id": "rewrite.wordy_phrase",
+      "original": "At the present time",
+      "replacement": "Now",
+      "occurrence": 1
+    },
+    {
+      "rule_id": "rewrite.wordy_phrase",
+      "original": "subsequent to",
+      "replacement": "after",
+      "occurrence": 1
+    }
+  ],
+  "unchanged": 0
+}

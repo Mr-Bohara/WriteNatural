@@ -1,0 +1,17 @@
+{
+  "strength": "moderate",
+  "protected_terms": [],
+  "notes": "A 31-word sentence is split at ', and'; the new sentence starts with the pronoun it, so the pronoun-reference warning is attached.",
+  "suggestions": [
+    {
+      "rule_id": "rewrite.split_sentence",
+      "original": ", and it was cleared for use by the safety team after the final inspection on Friday.",
+      "replacement": ". It was cleared for use by the safety team after the final inspection on Friday.",
+      "occurrence": 1,
+      "warnings": [
+        "pronoun_reference_risk"
+      ]
+    }
+  ],
+  "unchanged": 0
+}

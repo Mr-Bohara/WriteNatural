@@ -1,0 +1,20 @@
+{
+  "strength": "light",
+  "protected_terms": [],
+  "notes": "Two independent phrases in one sentence each get their own suggestion.",
+  "suggestions": [
+    {
+      "rule_id": "rewrite.wordy_phrase",
+      "original": "Prior to",
+      "replacement": "Before",
+      "occurrence": 1
+    },
+    {
+      "rule_id": "rewrite.wordy_phrase",
+      "original": "with regard to",
+      "replacement": "about",
+      "occurrence": 1
+    }
+  ],
+  "unchanged": 0
+}

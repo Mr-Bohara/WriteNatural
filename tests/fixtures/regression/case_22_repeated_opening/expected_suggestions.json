@@ -1,0 +1,17 @@
+{
+  "strength": "light",
+  "protected_terms": [],
+  "notes": "Three consecutive sentences start the same way; the last one gets a trailing phrase moved to the front, which always carries the low-confidence warning.",
+  "suggestions": [
+    {
+      "rule_id": "rewrite.vary_opening",
+      "original": "We collected the air samples in the morning.",
+      "replacement": "In the morning, we collected the air samples.",
+      "occurrence": 1,
+      "warnings": [
+        "low_confidence"
+      ]
+    }
+  ],
+  "unchanged": 0
+}

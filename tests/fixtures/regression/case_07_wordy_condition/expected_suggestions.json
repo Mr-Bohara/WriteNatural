@@ -1,0 +1,14 @@
+{
+  "strength": "light",
+  "protected_terms": [],
+  "notes": "Conditional phrase shortened to if.",
+  "suggestions": [
+    {
+      "rule_id": "rewrite.wordy_phrase",
+      "original": "In the event that",
+      "replacement": "If",
+      "occurrence": 1
+    }
+  ],
+  "unchanged": 0
+}

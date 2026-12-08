@@ -1,0 +1,1 @@
+The HTTP status is 404 in order to signal the error.

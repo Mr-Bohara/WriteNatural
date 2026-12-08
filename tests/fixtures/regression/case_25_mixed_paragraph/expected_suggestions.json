@@ -1,0 +1,20 @@
+{
+  "strength": "light",
+  "protected_terms": [],
+  "notes": "Two safe shortenings; the sentence with the date is left unchanged.",
+  "suggestions": [
+    {
+      "rule_id": "rewrite.wordy_phrase",
+      "original": "Prior to",
+      "replacement": "Before",
+      "occurrence": 1
+    },
+    {
+      "rule_id": "rewrite.wordy_phrase",
+      "original": "At this point in time",
+      "replacement": "Now",
+      "occurrence": 1
+    }
+  ],
+  "unchanged": 1
+}

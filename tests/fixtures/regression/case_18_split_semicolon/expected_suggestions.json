@@ -1,0 +1,14 @@
+{
+  "strength": "moderate",
+  "protected_terms": [],
+  "notes": "A 34-word sentence is split at its semicolon; both clauses stay intact.",
+  "suggestions": [
+    {
+      "rule_id": "rewrite.split_sentence",
+      "original": "; the lab then measured the temperature and the oxygen level of each sample and recorded the results in a shared spreadsheet.",
+      "replacement": ". The lab then measured the temperature and the oxygen level of each sample and recorded the results in a shared spreadsheet.",
+      "occurrence": 1
+    }
+  ],
+  "unchanged": 0
+}
